@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #0f1115;
+  color: #f8f9fb;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main.iframe-container {
+  flex: 1;
+  display: flex;
+}
+
+main.iframe-container iframe {
+  border: 0;
+  width: 100%;
+  height: 100%;
+}
+
+main.empty-state {
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  text-align: center;
+  gap: 1rem;
+}
+
+main.empty-state h1 {
+  font-size: clamp(1.5rem, 2vw + 1rem, 2.5rem);
+  margin: 0;
+}
+
+main.empty-state p {
+  margin: 0;
+  max-width: 32rem;
+  line-height: 1.5;
+}
+
